@@ -9,10 +9,12 @@ Anki decks for first-year Imperial JMC courses, built from the lecture notes:
 ## Install
 
 1. Download the files from the [latest release](../../releases/latest).
-2. In Anki, go to Tools > Add-ons > Install from file..., choose `lecture_notes.ankiaddon`, then restart Anki.
+2. In Anki, go to Tools > Add-ons > Install from file..., choose `lecture_notes.ankiaddon` and `inline_typst.ankiaddon`, then restart Anki.
 3. Double-click each `.apkg` you want (or use File > Import).
 
-The cards work anywhere, phones included, because the maths are images. On desktop Anki the add-on also makes theorem references clickable. It also adds a chapter view, a graph of how results depend on each other, and a button that opens the lecture notes at the right page. Each deck includes its course's PDF.
+The cards work anywhere, phones included, because the maths are images. On desktop Anki the Lecture Notes add-on also makes theorem references clickable. It also adds a chapter view, a graph of how results depend on each other, and a button that opens the lecture notes at the right page. Each deck includes its course's PDF.
+
+Inline Typst is only for editing. Click a formula in the card editor to change its Typst source, or use the Typst button to add one. It needs the [Typst CLI](https://github.com/typst/typst#installation) (`brew install typst` on a Mac). Reviewing cards works without it.
 
 ## Updating
 
