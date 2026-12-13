@@ -16,4 +16,4 @@ The cards work anywhere, phones included, because the maths are images. On deskt
 
 ## Updating
 
-Each new release replaces the last. Import the new `.apkg` over the old one. Anki updates the cards you already have and keeps your review history. If a release changes the add-on, install the new `.ankiaddon` too.
+Each new release replaces the last. Import the new `.apkg` over the old one. Anki updates the cards you already have and keeps your review history. It also replaces any edits you made to those cards, the My Notes field included, so keep anything you want to save somewhere else. If a release changes the add-on, install the new `.ankiaddon` too.
