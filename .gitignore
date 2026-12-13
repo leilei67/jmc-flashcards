@@ -1,0 +1,4 @@
+*.apkg
+*.ankiaddon
+README.txt
+.DS_Store
