@@ -2,7 +2,7 @@
 
 Anki decks for first-year Imperial JMC courses, built from the lecture notes:
 
-- **Analysis**: chapters 1–5
+- **Analysis**: chapters 1–5, plus a deck on uniform convergence (from Calculus problem sheet 7)
 - **Calculus and Applications**: chapters 1–23
 - **Linear Algebra and Groups**: chapters 1–5
 
